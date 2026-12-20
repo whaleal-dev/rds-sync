@@ -60,7 +60,7 @@ function QuickNavigation() {
           按任务进入
         </Heading>
         <p className={styles.quickRoutesIntro}>
-          关系型数据库同步 SDK：MySQL / Oracle / PostgreSQL 全量源，Sink 为 MySQL JDBC 或 Kafka。
+          关系型数据库同步工具：MySQL / Oracle / PostgreSQL 全量源，Sink 为 MySQL JDBC 或 Kafka。
           控制面与 mongo-sync 同构，数据面互不替代。
         </p>
         <div className={styles.quickRouteGrid}>
@@ -81,7 +81,7 @@ export default function Home(): ReactNode {
   return (
     <Layout
       title={siteConfig.title}
-      description="rds-sync 是 Whaleal 出品的关系型数据库同步 SDK：配置、同步模式、事件契约与 SPI、落地状态与排障。">
+      description="rds-sync 是 Whaleal 出品的关系型数据库同步工具：配置、同步模式、事件契约与 SPI、落地状态与排障。">
       <HomepageHeader />
       <main>
         <QuickNavigation />
