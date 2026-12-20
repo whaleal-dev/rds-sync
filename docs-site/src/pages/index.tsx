@@ -81,7 +81,7 @@ export default function Home(): ReactNode {
   return (
     <Layout
       title={siteConfig.title}
-      description="rds-sync 使用手册：关系型数据库同步 SDK 的配置、同步模式、事件契约与 SPI、落地状态与排障。">
+      description="rds-sync 是 Whaleal 出品的关系型数据库同步 SDK：配置、同步模式、事件契约与 SPI、落地状态与排障。">
       <HomepageHeader />
       <main>
         <QuickNavigation />

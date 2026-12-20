@@ -7,7 +7,7 @@ const siteUrl = process.env.DOCS_SITE_URL ?? 'https://docs.whaleal.com';
 const siteBaseUrl = process.env.DOCS_SITE_BASE_URL ?? '/rds-sync/';
 
 const config: Config = {
-  title: 'rds-sync 文档站',
+  title: 'rds-sync 关系型数据库同步 SDK | Whaleal 文档',
   tagline: '关系型数据库同步 SDK · MySQL / Oracle / PostgreSQL → MySQL 或 Kafka',
   favicon: 'img/favicon.png',
   future: {v4: true},
@@ -57,8 +57,9 @@ const config: Config = {
     ],
   ],
   themeConfig: {
+    image: 'https://docs.whaleal.com/img/social-card.svg',
     navbar: {
-      title: 'rds-sync',
+      title: 'rds-sync · Whaleal',
       logo: {
         alt: 'Whaleal',
         src: 'img/logo.svg',
@@ -109,6 +110,8 @@ const config: Config = {
             {label: 'aihub', href: 'https://docs.whaleal.com/aihub/'},
             {label: 'mongo-sync', href: 'https://docs.whaleal.com/mongo-sync/'},
             {label: 'rds-sync', href: 'https://docs.whaleal.com/rds-sync/'},
+            {label: 'mongodb-log', href: 'https://docs.whaleal.com/mongodb-log/'},
+            {label: 'mongodb-exam-web', href: 'https://docs.whaleal.com/mongodb-exam-web/'},
             {label: 'IELTS 雅思学习', href: 'https://ielts.whaleal.com/'},
           ],
         },
