@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="rds-sync — 关系型数据库同步 SDK">
-  <title>rds-sync — 关系型数据库同步 SDK</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="rds-sync — 关系型数据库同步工具">
+  <title>rds-sync — 关系型数据库同步工具</title>
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#2E86C1"/>
-      <stop offset="55%" stop-color="#4A6FD4"/>
-      <stop offset="100%" stop-color="#6A5ACD"/>
+      <stop offset="0%" stop-color="#A31C19"/>
+      <stop offset="52%" stop-color="#CF2C27"/>
+      <stop offset="100%" stop-color="#E43730"/>
     </linearGradient>
     <radialGradient id="glow" cx="84%" cy="14%" r="58%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.24"/>
@@ -32,11 +32,11 @@
         font-family="'Helvetica Neue', Helvetica, Arial, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif"
         font-size="72">rds-sync</text>
 
-  <text x="600" y="182" text-anchor="middle" fill="#EAEFFC"
+  <text x="600" y="182" text-anchor="middle" fill="#FFF1EF"
         font-family="'Helvetica Neue', Helvetica, Arial, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif"
-        font-size="25">关系型数据库同步 SDK · MySQL / Oracle / PostgreSQL</text>
+        font-size="25">关系型数据库同步工具 · MySQL / Oracle / PostgreSQL</text>
 
-  <text x="600" y="220" text-anchor="middle" fill="#DADCF6"
+  <text x="600" y="220" text-anchor="middle" fill="#FFE0DC"
         font-family="'Helvetica Neue', Helvetica, Arial, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif"
         font-size="21">全量 + 增量 · Pipeline 有序写 ｜ Sink：MySQL JDBC · Kafka（行级 envelope）</text>
 </svg>
