@@ -38,6 +38,9 @@ function HomepageHeader() {
     <header className={clsx('hero hero--primary', styles.heroBanner)}>
       <div className="container">
         <img className={styles.banner} src={bannerUrl} alt="rds-sync" />
+        <Heading as="h1" className="hero__title">
+          rds-sync — 关系型数据库同步工具
+        </Heading>
         <p className="hero__subtitle">{siteConfig.tagline}</p>
         <div className={styles.buttons}>
           <Link className="button button--secondary button--lg" to="/docs/">
@@ -81,7 +84,7 @@ export default function Home(): ReactNode {
   return (
     <Layout
       title={siteConfig.title}
-      description="rds-sync 是 Whaleal 出品的关系型数据库同步工具：配置、同步模式、事件契约与 SPI、落地状态与排障。">
+      description="rds-sync 是关系型数据库同步工具：MySQL / Oracle / PostgreSQL 全量源同步至 MySQL JDBC 或 Kafka；含事件契约与 SPI、配置项与落地状态。">
       <HomepageHeader />
       <main>
         <QuickNavigation />
