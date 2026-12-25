@@ -11,6 +11,20 @@ const config: Config = {
   tagline: '关系型数据库同步工具 · MySQL / Oracle / PostgreSQL → MySQL 或 Kafka',
   favicon: 'img/favicon.png',
   future: {v4: true},
+  headTags: [
+    {
+      tagName: 'script',
+      attributes: {type: 'application/ld+json'},
+      innerHTML: JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'WebSite',
+        name: 'rds-sync 关系型数据库同步工具',
+        url: 'https://docs.whaleal.com/rds-sync/',
+        inLanguage: 'zh-CN',
+        description: 'rds-sync 是关系型数据库同步工具：MySQL / Oracle / PostgreSQL 全量同步至 MySQL JDBC 或 Kafka，含事件契约与 SPI。',
+      }),
+    },
+  ],
   url: siteUrl,
   baseUrl: siteBaseUrl,
   organizationName: 'whaleal-dev',
