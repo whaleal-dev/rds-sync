@@ -1,3 +1,7 @@
+---
+title: "架构契约"
+description: "rds-sync 架构契约（方案 C：Hybrid）：事件模型、SPI、配置装配点与 Kafka 消息契约的定稿范围。"
+---
 # rds-sync 架构契约（方案 C：Hybrid）
 
 > 关系型数据库同步产品。文档库由姊妹仓 [mongo-sync](https://github.com/whaleal-dev/mongo-sync) 负责；本仓**不**包含 Mongo / Hadoop / HDFS。  

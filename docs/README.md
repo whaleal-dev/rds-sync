@@ -1,10 +1,15 @@
+---
+title: 使用手册
+description: "rds-sync 是关系型数据库同步工具，支持 MySQL / Oracle / PostgreSQL 全量源与 MySQL JDBC、Kafka。"
+---
+
 <p align="center">
-  <img src="assets/banner.svg" alt="rds-sync — 关系型数据库同步 SDK" />
+  <img src="assets/banner.svg" alt="rds-sync — 关系型数据库同步工具" />
 </p>
 
 # rds-sync 使用手册
 
-> **关系型数据库同步 SDK（Java 8+）** —— MySQL / Oracle / PostgreSQL 全量源，Sink 为 MySQL JDBC 或 Kafka。
+> **关系型数据库同步工具（Java 8+）** —— MySQL / Oracle / PostgreSQL 全量源，Sink 为 MySQL JDBC 或 Kafka。
 
 本目录是面向**接入方与运维**的使用手册。仓库根目录的 [README.md](../README.md) 做产品概览与选型，深入细节以本手册为准。
 

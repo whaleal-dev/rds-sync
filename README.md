@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/banner.svg" alt="rds-sync — 关系型数据库同步 SDK" />
+  <img src="docs/assets/banner.svg" alt="rds-sync — 关系型数据库同步工具" />
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 
 # rds-sync
 
-**关系型数据库同步 SDK**（Java 8+）
+**关系型数据库同步工具**（Java 8+）
 
 **主路径：MySQL / Oracle / PostgreSQL → MySQL 或 Kafka**。  
 面向异构搬迁、灾备、变更投递：控制面与 [mongo-sync](https://github.com/whaleal-dev/mongo-sync) 对齐；数据面只认行级 `RowChange` / `DdlEvent`；**Pipeline 只认 `RowChangeSink`**，MYSQL 与 KAFKA 并列。

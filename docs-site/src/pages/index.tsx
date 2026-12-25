@@ -4,6 +4,7 @@ import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
+import Head from '@docusaurus/Head';
 import Heading from '@theme/Heading';
 
 import styles from './index.module.css';
@@ -84,7 +85,9 @@ export default function Home(): ReactNode {
   return (
     <Layout
       title={siteConfig.title}
-      description="rds-sync 是关系型数据库同步工具：MySQL / Oracle / PostgreSQL 全量同步至 MySQL JDBC 或 Kafka，含事件契约与 SPI。">
+      description="rds-sync 同步工具：MySQL / Oracle / PostgreSQL 全量同步至 MySQL JDBC 或 Kafka，含事件契约与 SPI。">
+      {/* 首页 title 固定完整定位标题，不受文档页站点短名后缀影响 */}
+      <Head><title>rds-sync 关系型数据库同步工具</title></Head>
       <HomepageHeader />
       <main>
         <QuickNavigation />

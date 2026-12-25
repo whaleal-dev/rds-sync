@@ -1,3 +1,6 @@
+---
+description: "本页多为契约：RdsSyncClient 目前只有接口、无实现类，SinkFactory 抛异常；可运行片段见快速开始。"
+---
 # SDK 与 SPI
 
 > ⚠️ 本页绝大多数内容是**契约**。`RdsSyncClient` 目前只有接口、没有实现类；`SinkFactory.create()` 一律抛 `UnsupportedOperationException`。可直接运行的片段见 [快速开始](../getting-started/quickstart.md)。
