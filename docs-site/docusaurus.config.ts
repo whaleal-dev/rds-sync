@@ -24,6 +24,18 @@ const config: Config = {
         description: 'rds-sync 是关系型数据库同步工具：MySQL / Oracle / PostgreSQL 全量同步至 MySQL JDBC 或 Kafka，含事件契约与 SPI。',
       }),
     },
+    {
+      // 百度统计（docs.whaleal.com 站点）：docs 域各站共用同一 ID。
+      tagName: 'script',
+      attributes: {},
+      innerHTML: `var _hmt = _hmt || [];
+(function() {
+var hm = document.createElement("script");
+hm.src = "https://hm.baidu.com/hm.js?a592df7e4a0c989182fad01e4332e365";
+var s = document.getElementsByTagName("script")[0];
+s.parentNode.insertBefore(hm, s);
+})();`,
+    },
   ],
   url: siteUrl,
   baseUrl: siteBaseUrl,
