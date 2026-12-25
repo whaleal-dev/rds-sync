@@ -7,7 +7,7 @@ const siteUrl = process.env.DOCS_SITE_URL ?? 'https://docs.whaleal.com';
 const siteBaseUrl = process.env.DOCS_SITE_BASE_URL ?? '/rds-sync/';
 
 const config: Config = {
-  title: 'rds-sync 关系型数据库同步工具 | Whaleal 文档',
+  title: 'rds-sync 关系型数据库同步工具',
   tagline: '关系型数据库同步工具 · MySQL / Oracle / PostgreSQL → MySQL 或 Kafka',
   favicon: 'img/favicon.png',
   future: {v4: true},

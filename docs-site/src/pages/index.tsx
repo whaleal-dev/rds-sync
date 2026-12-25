@@ -84,7 +84,7 @@ export default function Home(): ReactNode {
   return (
     <Layout
       title={siteConfig.title}
-      description="rds-sync 是关系型数据库同步工具：MySQL / Oracle / PostgreSQL 全量源同步至 MySQL JDBC 或 Kafka；含事件契约与 SPI、配置项与落地状态。">
+      description="rds-sync 是关系型数据库同步工具：MySQL / Oracle / PostgreSQL 全量同步至 MySQL JDBC 或 Kafka，含事件契约与 SPI。">
       <HomepageHeader />
       <main>
         <QuickNavigation />
